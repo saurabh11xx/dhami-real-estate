@@ -10,15 +10,16 @@ All central business information is located in a single configuration file:
 
 ### 1. Contact & Communication Information
 
-| Item | Current Development Value | Owner's Verified Production Value | Status |
+| Item | Configured Production Value | Notes | Status |
 | :--- | :--- | :--- | :---: |
-| **Primary Calling Number** | `+91 98111 00000` | *Owner to provide verified 10-digit SIM* | ⏳ Pending |
-| **WhatsApp Business Number** | `919811100000` | *Owner to provide active WhatsApp number* | ⏳ Pending |
-| **Official Email Address** | `contact@dhamirealestate.com` | *Owner to set up domain mailbox* | ⏳ Pending |
-| **Office Address Line 1** | `Sector 62` | *Add exact Shop/Office/Floor number & Tower* | ⏳ Pending |
-| **Office Address Line 2** | `Commercial District, Near Metro Station`| *Add specific landmark / market name* | ⏳ Pending |
-| **Postal Code** | `201309` | Confirm pincode | ⏳ Pending |
-| **Google Maps Place URL** | Generic Sector 62 Query | *Paste exact Google Business Profile Place Link* | ⏳ Pending |
+| **Founder / CEO** | `Birender Singh Dhami` | Displayed on About, Contact, Footer & JSON-LD | ✅ Verified |
+| **Primary Calling & WhatsApp** | `+91 99904 24286` | `tel:+919990424286` & `wa.me/919990424286` | ✅ Verified |
+| **Alternate Calling Number** | `+91 97168 07042` | `tel:+919716807042` | ✅ Verified |
+| **Official Email Address** | `dhamirealestate48@gmail.com` | Active business mailbox | ✅ Verified |
+| **Office Address** | `Sector 32, Noida, Uttar Pradesh` | Near Wave City Center & Noida City Centre Metro | ✅ Verified |
+| **Postal Code** | `201301` | Sector 32, Noida | ✅ Verified |
+| **GSTIN** | `09AQNPD2164R1Z8` | Displayed in Footer, About, Contact & Schema | ✅ Verified |
+| **Google Maps Place URL** | Sector 32 Noida Query | *Optional: paste exact Google Business Profile Place Link when claimed* | ⏳ Optional |
 
 > **Note:** Update these in `src/config/business.js`. When updated, all `tel:`, `mailto:`, WhatsApp prefilled links, header micro-bars, footers, contact pages, and Schema.org JSON-LD structured data will update automatically across the entire site.
 
@@ -26,11 +27,11 @@ All central business information is located in a single configuration file:
 
 ### 2. Leadership & About Section Details
 
-| Item | Description | Action Required |
+| Item | Description | Status / Next Step |
 | :--- | :--- | :--- |
-| **Founder / Managing Director Name** | The primary consultant's actual name | Replace generic references in `src/pages/About.jsx` |
-| **Founder Photograph** | High-resolution portrait in office setting | Place image in `src/assets/` or provide CDN URL |
-| **Company Heritage Story** | True story of how Dhami Real Estate started | Review and customize text in `src/pages/About.jsx` |
+| **Founder & CEO Name** | `Birender Singh Dhami` | ✅ Added in `src/config/business.js`, `About.jsx`, `AboutIntro.jsx` |
+| **Founder Photograph** | High-resolution portrait in office setting | Optional: place image in `src/assets/` when available |
+| **Flagship Projects** | **Wave Amore (Sector 32)** & **Godrej Woods (Sector 43)** | ✅ Added in `src/data/projects.js` & `FeaturedProjects.jsx` |
 | **Scope of Construction Services** | Clarify exact construction offerings | Confirm whether services are interior renovation, finishing advisory, or turnkey contracting |
 
 ---
@@ -49,7 +50,7 @@ All central business information is located in a single configuration file:
 
 ### 4. Live Property Listings Replacement
 
-Currently, the site displays 6 structured demonstration listings clearly tagged with `Demo Preview` badges in:
+Currently, the site displays 8 structured demonstration listings clearly tagged with `Demo Preview` badges (including representative Wave Amore Sector 32 and Godrej Woods Sector 43 profiles) in:
 📁 **[`src/data/properties.js`](./src/data/properties.js)**
 
 To publish live property inventory:

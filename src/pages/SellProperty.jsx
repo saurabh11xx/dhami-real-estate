@@ -56,7 +56,7 @@ export default function SellProperty() {
 
                 <div className="space-y-4 text-sm sm:text-base">
                   <p>
-                    Whether you are an NRI owner with an apartment in Sector 137, an investor looking to exit a commercial unit in Sector 62, or a family selling an independent builder floor in Sector 50, achieving true market value requires realistic pricing from day one.
+                    Whether you own a residence in Wave Amore (Sector 32) or Godrej Woods (Sector 43), an apartment in Sector 137, a commercial unit in Sector 62, or an independent builder floor in Sector 50, achieving true market value requires realistic pricing from day one.
                   </p>
                   <p>
                     Overpricing a property leads to stagnation on marketplace portals, while underpricing leaves money on the table. We analyze registered sale deed values in your immediate society to position your property accurately.
@@ -134,7 +134,7 @@ export default function SellProperty() {
 
             {/* Right: Consultation Form */}
             <div className="lg:col-span-5">
-              <ContactForm defaultIntent="Sell" defaultLocation="Sector 50 / Central Noida" />
+              <ContactForm defaultIntent="Sell" defaultLocation="Sector 32 / Sector 43, Noida" />
             </div>
           </div>
         </div>

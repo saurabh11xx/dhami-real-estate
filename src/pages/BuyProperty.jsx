@@ -56,7 +56,7 @@ export default function BuyProperty() {
 
                 <div className="space-y-4 text-sm sm:text-base">
                   <p>
-                    From high-rise residences along the Noida Expressway and Sector 150 to independent builder floors in Sectors 50 and 51, property choices in Noida differ drastically in density, registry costs, builder maintenance quality, and transit connectivity.
+                    From luxury developments like Wave Amore (Sector 32) and Godrej Woods (Sector 43) to expressway high-rises in Sector 150 and independent builder floors in Sectors 50 and 51, property choices in Noida differ drastically in density, registry costs, builder maintenance quality, and transit connectivity.
                   </p>
                   <p>
                     Rather than showing you every available flat on the market, we take time to evaluate your family size, daily commute, school preferences, and budget. We then narrow down a shortlist of vetted developments with proven delivery track records.
@@ -115,7 +115,7 @@ export default function BuyProperty() {
                   Ready to Discuss Your Home Buying Requirement?
                 </h3>
                 <p className="text-xs text-sandstone-300 leading-relaxed">
-                  Call our Sector 62 office directly or send your budget and preferred sectors via WhatsApp for an immediate curated response.
+                  Call our Sector 32 office directly or send your budget and preferred sectors via WhatsApp for an immediate curated response.
                 </p>
                 <div className="pt-2 flex flex-wrap gap-3">
                   <a
@@ -140,7 +140,7 @@ export default function BuyProperty() {
 
             {/* Right: Consultation Form */}
             <div className="lg:col-span-5">
-              <ContactForm defaultIntent="Buy" defaultLocation="Sector 150 / Expressway" />
+              <ContactForm defaultIntent="Buy" defaultLocation="Wave Amore (Sec 32) / Godrej Woods (Sec 43)" />
             </div>
           </div>
         </div>

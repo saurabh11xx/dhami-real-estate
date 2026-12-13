@@ -56,7 +56,7 @@ export default function About() {
               </p>
 
               <p>
-                <strong>Dhami Real Estate & Construction</strong> was established to provide an authentic alternative. Headquartered in Sector 62, Noida, our focus is simple: listen carefully to what a family or business actually needs, evaluate genuine on-ground options across sectors, and guide you through the process with personal accountability.
+                <strong>Dhami Real Estate &amp; Construction</strong>, founded and led by <strong>{BUSINESS_CONFIG.leadership.name}</strong> ({BUSINESS_CONFIG.leadership.role}), was established to provide an authentic alternative. Headquartered in Sector 32, Noida, our core focus includes Central Noida's premier residential developments—especially <strong>Wave Amore (Sector 32)</strong> and <strong>Godrej Woods (Sector 43)</strong>—alongside verified residential and commercial opportunities across Noida and Delhi NCR.
               </p>
 
               <div className="p-5 bg-white border border-sandstone-300 rounded-md my-6">
@@ -96,13 +96,13 @@ export default function About() {
                   </div>
                   <div>
                     <span className="text-[10px] font-bold text-brass-500 uppercase tracking-widest block">
-                      Consultancy Advisory
+                      {BUSINESS_CONFIG.leadership.role}
                     </span>
                     <h3 className="font-serif text-lg font-bold text-charcoal-900">
-                      Dhami Real Estate Leadership
+                      {BUSINESS_CONFIG.leadership.name}
                     </h3>
                     <p className="text-xs text-charcoal-600">
-                      Noida, Gautam Buddha Nagar
+                      {BUSINESS_CONFIG.name} • Sector 32, Noida
                     </p>
                   </div>
                 </div>
@@ -114,11 +114,11 @@ export default function About() {
                 <div className="pt-2 border-t border-sandstone-200 space-y-3 text-xs text-charcoal-700">
                   <div className="flex items-center gap-2">
                     <MapPin className="w-4 h-4 text-forest-700 shrink-0" />
-                    <span>Sector 62, Noida, Uttar Pradesh</span>
+                    <span>Sector 32, Noida, Uttar Pradesh – 201301</span>
                   </div>
                   <div className="flex items-center gap-2">
                     <ShieldCheck className="w-4 h-4 text-forest-700 shrink-0" />
-                    <span>Direct phone and WhatsApp assistance</span>
+                    <span>GSTIN: <strong className="font-mono text-charcoal-900">{BUSINESS_CONFIG.compliance.gstin}</strong></span>
                   </div>
                 </div>
 
@@ -129,6 +129,13 @@ export default function About() {
                   >
                     <Phone className="w-4 h-4" />
                     <span>Call {BUSINESS_CONFIG.contact.displayPhone}</span>
+                  </a>
+                  <a
+                    href={BUSINESS_CONFIG.contact.secondaryPhoneCallable}
+                    className="btn-secondary w-full justify-center !py-2.5 text-xs"
+                  >
+                    <Phone className="w-4 h-4" />
+                    <span>Call {BUSINESS_CONFIG.contact.secondaryDisplayPhone}</span>
                   </a>
                   <a
                     href={getWhatsAppUrl("Hello Dhami Real Estate, I would like to schedule an introductory consultation.")}
@@ -163,7 +170,7 @@ export default function About() {
             Ready to Explore Properties with Local Guidance?
           </h2>
           <p className="text-xs sm:text-sm text-charcoal-600 max-w-xl mx-auto mb-6">
-            View our curated demonstration property inventory or visit our office in Sector 62, Noida.
+            View our curated demonstration property inventory or visit our office in Sector 32, Noida.
           </p>
           <div className="flex items-center justify-center gap-4">
             <Link to="/properties" className="btn-primary !py-2.5 !px-5 text-xs font-semibold">

@@ -4,9 +4,10 @@
 > **Important Disclosure:**  
 > Website code alone cannot create or verify a Google Business Profile (Google Maps listing). Google requires physical office verification (postcard, video verification, or phone OTP). Follow the step-by-step instructions below to maximize local discoverability for high-intent searches such as:
 > - *Dhami Real Estate & Construction*
-> - *Property Dealer in Noida Sector 62*
+> - *Property Dealer in Noida Sector 32*
+> - *Wave Amore Sector 32 Noida*
+> - *Godrej Woods Sector 43 Noida*
 > - *Real Estate Consultant in Noida*
-> - *Buy Property in Noida / Noida Expressway*
 
 ---
 
@@ -29,7 +30,7 @@
 #### Step 3: Office Location & Service Areas
 - **Office Location:** Choose "Yes, I have an office location customers can visit".
 - Enter the exact office address matching your website (`src/config/business.js`):
-  - *Sector 62, Commercial District, Noida, Uttar Pradesh, 201309, India*
+  - *Sector 32, Near Wave City Center, Noida, Uttar Pradesh, 201301, India*
 - **Service Areas (Crucial for Local Visibility):**
   - Add:
     - `Noida, Uttar Pradesh`
@@ -80,7 +81,7 @@ Once the website is deployed to your live domain (`https://dhamirealestate.com`)
 1. In the left navigation menu, click **Sitemaps**.
 2. Under "Add a new sitemap", enter: `sitemap.xml`
 3. Click **Submit**.
-4. The status will update to **"Success"**. Google will discover all 16 pre-rendered routes immediately:
+4. The status will update to **"Success"**. Google will discover all 18 pre-rendered routes immediately:
    - `https://dhamirealestate.com/`
    - `https://dhamirealestate.com/about`
    - `https://dhamirealestate.com/services`
@@ -88,7 +89,9 @@ Once the website is deployed to your live domain (`https://dhamirealestate.com`)
    - `https://dhamirealestate.com/services/sell-property`
    - `https://dhamirealestate.com/services/rental-properties`
    - `https://dhamirealestate.com/properties`
-   - All individual property detail pages
+   - `https://dhamirealestate.com/properties/3bhk-wave-amore-wave-city-center-sector-32-noida`
+   - `https://dhamirealestate.com/properties/3bhk-godrej-woods-forest-living-sector-43-noida`
+   - All other individual property detail pages
    - `https://dhamirealestate.com/areas`
    - `https://dhamirealestate.com/contact`
    - `https://dhamirealestate.com/privacy-policy`

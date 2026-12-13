@@ -57,10 +57,18 @@ export default function Header() {
             <a
               href={BUSINESS_CONFIG.contact.phoneCallable}
               className="inline-flex items-center gap-1.5 hover:text-ivory-50 transition-colors"
-              title="Call Dhami Real Estate"
+              title="Call Primary Number"
             >
               <Phone className="w-3.5 h-3.5 text-brass-400" />
               <span>{BUSINESS_CONFIG.contact.displayPhone}</span>
+            </a>
+            <span className="text-charcoal-600">/</span>
+            <a
+              href={BUSINESS_CONFIG.contact.secondaryPhoneCallable}
+              className="hover:text-ivory-50 transition-colors"
+              title="Call Alternate Number"
+            >
+              {BUSINESS_CONFIG.contact.secondaryDisplayPhone}
             </a>
             <span className="text-charcoal-600">|</span>
             <a
@@ -282,6 +290,13 @@ export default function Header() {
               >
                 <Phone className="w-4 h-4" />
                 <span>Call {BUSINESS_CONFIG.contact.displayPhone}</span>
+              </a>
+              <a
+                href={BUSINESS_CONFIG.contact.secondaryPhoneCallable}
+                className="btn-secondary w-full justify-center !py-2.5"
+              >
+                <Phone className="w-4 h-4" />
+                <span>Call {BUSINESS_CONFIG.contact.secondaryDisplayPhone}</span>
               </a>
               <a
                 href={getWhatsAppUrl("Hello Dhami Real Estate, I visited your website and would like to enquire.")}

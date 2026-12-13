@@ -6,12 +6,22 @@
 export const SERVICE_AREAS = [
   {
     id: "noida",
-    name: "Noida (New Okhla Industrial Development Authority)",
+    name: "Noida (Central Sectors 32 & 43, Expressway & Established Belts)",
     shortName: "Noida",
     badge: "Primary Hub",
-    headline: "Well-Planned Sectors, Signal-Free Expressways & Robust Social Infrastructure",
-    description: "Noida offers one of the most structured urban master plans in the National Capital Region. With wide sector roads, planned green belts, an extensive Aqua Line and Blue Line metro network, and rapid connectivity to South and East Delhi via the DND Flyway and Kalindi Kunj, Noida continues to be the preferred address for families and IT professionals alike.",
+    headline: "Specialising in Wave Amore (Sector 32), Godrej Woods (Sector 43) & Prime Noida Sectors",
+    description: "Based directly in Sector 32, Noida, our core day-to-day advisory focuses on Central Noida's premier developments—most notably Wave Amore (Wave City Center, Sector 32) and Godrej Woods (Sector 43)—alongside well-planned residential, builder floor, and commercial corridors across Noida.",
     keySectors: [
+      {
+        name: "Sector 32 (Wave City Center & Wave Amore)",
+        type: "Central Noida Luxury Hub & Our Office Location",
+        highlights: "Home to Wave Amore ready-to-move 2/3/4 BHK residences, zero-vehicular podium greens, Logix City Centre Mall, and immediate walking access to Noida City Centre Blue Line Metro."
+      },
+      {
+        name: "Sector 43 (Godrej Woods & Golf Course Belt)",
+        type: "Forest-Themed Luxury Residences & Central Greens",
+        highlights: "Features Godrej Woods with 600+ trees, multi-level clubhouse, infinity pools, Golf Course Road adjacency, and rapid access to Noida Golf Course Metro & the Expressway."
+      },
       {
         name: "Sector 150 (Sports City)",
         type: "Low-Density Residential & Luxury High-Rises",
@@ -38,8 +48,8 @@ export const SERVICE_AREAS = [
         highlights: "Major IT parks, educational institutions, Blue Line metro station, and swift access to Indirapuram and NH-24."
       }
     ],
-    propertyTypes: ["Multi-story High-Rise Apartments", "Independent Builder Floors", "Corporate IT Offices", "Plotted Allotments"],
-    connectivity: "DND Flyway, Noida-Greater Noida Expressway, Delhi Metro Blue Line, Aqua Line Metro, FNG Corridor."
+    propertyTypes: ["Wave Amore & Godrej Woods Flats", "High-Rise Apartments", "Independent Builder Floors", "Corporate Offices"],
+    connectivity: "Noida City Centre & Golf Course Metro (Blue Line), DND Flyway, Noida-Greater Noida Expressway, Aqua Line Metro."
   },
   {
     id: "greater-noida-west",
@@ -111,7 +121,7 @@ export const SERVICE_AREAS = [
       {
         name: "Indirapuram & Vaishali",
         type: "Bordering Commercial & Residential Hubs",
-        highlights: "Quick access to Sector 62 Noida via CISF Road and NH-24 Delhi-Meerut Expressway."
+        highlights: "Quick access to Noida via CISF Road and NH-24 Delhi-Meerut Expressway."
       }
     ],
     propertyTypes: ["Cooperative Group Housing Society (CGHS) Flats", "Independent Builder Floors"],

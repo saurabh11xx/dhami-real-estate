@@ -142,7 +142,7 @@ export default function Areas() {
                 to="/contact"
                 className="btn-secondary !py-2.5 !px-5 text-xs font-semibold !text-ivory-50 !border-ivory-200 hover:!bg-forest-800"
               >
-                <span>Visit Sector 62 Office</span>
+                <span>Visit Sector 32 Office</span>
               </Link>
             </div>
           </div>

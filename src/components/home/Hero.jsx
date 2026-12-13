@@ -37,7 +37,7 @@ export default function Hero() {
           {/* Subtle Tagline Badge */}
           <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-forest-800/80 border border-forest-600/60 backdrop-blur-xs text-brass-300 text-xs font-semibold tracking-wider uppercase mb-6">
             <Shield className="w-3.5 h-3.5" />
-            <span>Local Real Estate Consultancy • Noida & Delhi NCR</span>
+            <span>Local Real Estate Consultancy • Sector 32, Noida &amp; Delhi NCR</span>
           </div>
 
           {/* Main Headline */}
@@ -50,7 +50,7 @@ export default function Hero() {
 
           {/* Supporting Text */}
           <p className="mt-5 text-base sm:text-lg text-sandstone-200 leading-relaxed font-sans max-w-2xl">
-            Buying, selling or renting in Noida and Delhi NCR? Dhami Real Estate & Construction helps you explore verified properties and make informed decisions with personal, transparent guidance.
+            Buying, selling or renting in Wave Amore (Sector 32), Godrej Woods (Sector 43), or across Noida &amp; Delhi NCR? Dhami Real Estate &amp; Construction helps you explore verified properties with personal, transparent guidance.
           </p>
 
           {/* CTAs */}
@@ -121,6 +121,8 @@ export default function Hero() {
                     className="w-full pl-9 pr-3 py-2.5 bg-ivory-50 border border-sandstone-300 rounded text-xs sm:text-sm font-medium text-charcoal-900 focus:bg-white transition-colors"
                   >
                     <option value="">All Sectors & Regions</option>
+                    <option value="Sector 32">Sector 32 (Wave Amore / City Center)</option>
+                    <option value="Sector 43">Sector 43 (Godrej Woods)</option>
                     <option value="Sector 150">Sector 150 (Expressway)</option>
                     <option value="Sector 50">Sector 50 (Central Noida)</option>
                     <option value="Sector 78">Sector 78 (7x Sector Belt)</option>

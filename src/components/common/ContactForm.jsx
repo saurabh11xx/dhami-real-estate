@@ -45,7 +45,7 @@ export default function ContactForm({ defaultIntent = "Buy", defaultLocation = "
       `• *Interest:* ${formData.interest}\n` +
       `• *Preferred Location:* ${formData.preferredLocation.trim() || 'Noida / NCR'}\n` +
       (formData.message.trim() ? `• *Message:* ${formData.message.trim()}\n` : '') +
-      `• *Source:* dhamirealestate.com`;
+      `• *Source:* Dhami Real Estate Website`;
 
     const waLink = getWhatsAppUrl(structuredMsg);
 
@@ -230,7 +230,7 @@ export default function ContactForm({ defaultIntent = "Buy", defaultLocation = "
                 type="text"
                 id="preferredLocation"
                 name="preferredLocation"
-                placeholder="e.g. Sector 150, Noida Expressway"
+                placeholder="e.g. Wave Amore (Sec 32), Godrej Woods (Sec 43)"
                 value={formData.preferredLocation}
                 onChange={(e) => setFormData({ ...formData, preferredLocation: e.target.value })}
                 className="w-full px-3.5 py-2.5 bg-ivory-50 border border-sandstone-300 rounded text-sm text-charcoal-900 placeholder-charcoal-400 focus:bg-white transition-colors"

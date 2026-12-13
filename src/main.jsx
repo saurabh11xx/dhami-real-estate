@@ -6,7 +6,7 @@ import './index.css';
 
 const container = document.getElementById('root');
 
-if (container.hasChildNodes()) {
+if (container && container.firstElementChild) {
   ReactDOM.hydrateRoot(
     container,
     <React.StrictMode>

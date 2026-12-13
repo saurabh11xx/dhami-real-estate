@@ -14,7 +14,7 @@ export default function ContactSection() {
         <SectionHeader
           badge="Reach Our Team"
           title="Visit Our Noida Office or Connect Online"
-          subtitle="We welcome you to visit our office in Sector 62, Noida, or reach out directly via call or WhatsApp to discuss your property requirements."
+          subtitle="Visit our office in Sector 32, Noida, or reach out directly via call or WhatsApp to discuss Wave Amore, Godrej Woods, or your property requirements."
           centered
         />
 
@@ -37,17 +37,25 @@ export default function ContactSection() {
 
               {/* Direct Calling & Messaging Links */}
               <div className="pt-4 border-t border-sandstone-200 space-y-3 text-xs sm:text-sm">
-                <div className="flex items-center justify-between">
-                  <div className="flex items-center gap-2.5 text-charcoal-700">
+                <div className="flex items-start justify-between gap-4">
+                  <div className="flex items-center gap-2.5 text-charcoal-700 mt-0.5">
                     <Phone className="w-4 h-4 text-forest-700 shrink-0" />
                     <span>Phone:</span>
                   </div>
-                  <a
-                    href={c.phoneCallable}
-                    className="font-semibold text-charcoal-900 hover:text-forest-700"
-                  >
-                    {c.displayPhone}
-                  </a>
+                  <div className="text-right flex flex-col gap-0.5">
+                    <a
+                      href={c.phoneCallable}
+                      className="font-semibold text-charcoal-900 hover:text-forest-700"
+                    >
+                      {c.displayPhone}
+                    </a>
+                    <a
+                      href={c.secondaryPhoneCallable}
+                      className="font-semibold text-charcoal-900 hover:text-forest-700"
+                    >
+                      {c.secondaryDisplayPhone}
+                    </a>
+                  </div>
                 </div>
 
                 <div className="flex items-center justify-between">
@@ -73,7 +81,7 @@ export default function ContactSection() {
                     </div>
                     <a
                       href={c.emailCallable}
-                      className="font-semibold text-charcoal-900 hover:text-forest-700 truncate max-w-[200px]"
+                      className="font-semibold text-charcoal-900 hover:text-forest-700 truncate max-w-[230px]"
                     >
                       {c.email}
                     </a>
@@ -134,7 +142,7 @@ export default function ContactSection() {
 
           {/* Right Column: Direct Consultation Form */}
           <div className="lg:col-span-7">
-            <ContactForm defaultIntent="Buy" defaultLocation="Sector 62, Noida" />
+            <ContactForm defaultIntent="Buy" defaultLocation="Sector 32 / Wave Amore, Noida" />
           </div>
         </div>
       </div>

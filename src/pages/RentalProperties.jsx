@@ -138,7 +138,7 @@ export default function RentalProperties() {
 
             {/* Right: Consultation Form */}
             <div className="lg:col-span-5">
-              <ContactForm defaultIntent="Rent" defaultLocation="Sector 78 / Central Noida" />
+              <ContactForm defaultIntent="Rent" defaultLocation="Sector 32 / Sector 43, Noida" />
             </div>
           </div>
         </div>

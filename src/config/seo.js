@@ -8,8 +8,8 @@ import { BUSINESS_CONFIG } from './business.js';
 export const DEFAULT_SEO = {
   siteName: "Dhami Real Estate & Construction",
   titleTemplate: "%s | Dhami Real Estate & Construction Noida",
-  defaultTitle: "Dhami Real Estate & Construction | Trusted Property Consultants in Noida & Delhi NCR",
-  defaultDescription: "Dhami Real Estate & Construction is a dedicated local property consultancy in Noida. We assist with buying, selling, and renting apartments, builder floors, plots, and commercial spaces across Noida, Greater Noida, and Delhi NCR.",
+  defaultTitle: "Dhami Real Estate & Construction | Property Consultants in Sector 32 Noida",
+  defaultDescription: "Dhami Real Estate & Construction, led by Birender Singh Dhami in Sector 32 Noida, specialises in Wave Amore (Sector 32), Godrej Woods (Sector 43), and verified residential & commercial properties across Noida and Delhi NCR.",
   canonicalBase: BUSINESS_CONFIG.domain,
   locale: "en_IN",
   ogImage: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
@@ -18,58 +18,58 @@ export const DEFAULT_SEO = {
 
 export const ROUTE_SEO = {
   "/": {
-    title: "Dhami Real Estate & Construction | Trusted Property Consultants in Noida & Delhi NCR",
-    description: "Looking to buy, sell, or rent property in Noida or Greater Noida? Dhami Real Estate & Construction offers personal guidance, verified listings, and genuine local expertise.",
+    title: "Dhami Real Estate & Construction | Wave Amore & Godrej Woods Specialists, Sector 32 Noida",
+    description: "Looking to buy, sell, or rent in Wave Amore (Sector 32), Godrej Woods (Sector 43), or across Noida & Greater Noida? Connect with Birender Singh Dhami at Dhami Real Estate & Construction.",
     canonical: `${BUSINESS_CONFIG.domain}/`,
-    keywords: "Dhami Real Estate, Dhami Real Estate Noida, Property Dealer in Noida, Real Estate Consultant in Noida, Buy Property in Noida, Property for Rent in Noida, Real Estate Services in Delhi NCR",
+    keywords: "Dhami Real Estate, Birender Singh Dhami, Wave Amore Sector 32 Noida, Godrej Woods Sector 43 Noida, Property Dealer Sector 32 Noida, Real Estate Consultant Noida",
   },
   "/about": {
-    title: "About Our Firm | Dhami Real Estate & Construction",
-    description: "Learn about Dhami Real Estate & Construction, our family-led boutique consultancy approach, local roots in Noida, and commitment to transparent property guidance.",
+    title: "About Birender Singh Dhami & Our Firm | Dhami Real Estate Sector 32 Noida",
+    description: "Meet Birender Singh Dhami, Founder & CEO of Dhami Real Estate & Construction in Sector 32, Noida. Dedicated property consultancy for Wave Amore, Godrej Woods, and Noida NCR.",
     canonical: `${BUSINESS_CONFIG.domain}/about`,
-    keywords: "About Dhami Real Estate, Real Estate Agency Noida, Trusted Property Dealer Noida, Property Consultant Noida Sector 62",
+    keywords: "About Dhami Real Estate, Birender Singh Dhami, Real Estate Agency Sector 32 Noida, Property Consultant Noida Sector 32, Wave Amore Advisor",
   },
   "/services": {
     title: "Real Estate Services | Buying, Selling & Rental Guidance in Noida",
     description: "Explore comprehensive property services by Dhami Real Estate & Construction: home buying, property selling, rental advisory, commercial leasing, and residential plots in Noida & NCR.",
     canonical: `${BUSINESS_CONFIG.domain}/services`,
-    keywords: "Real Estate Services Noida, Buy Property Noida, Sell Property Noida, Property Rental Services Noida, Property Consultation Delhi NCR",
+    keywords: "Real Estate Services Noida, Buy Property Sector 32 Noida, Sell Property Noida, Property Rental Services Noida, Property Consultation Delhi NCR",
   },
   "/services/buy-property": {
-    title: "Property Buying Assistance in Noida & Greater Noida | Dhami Real Estate",
-    description: "Personalized assistance for buying your dream flat, independent floor, or villa in Noida. Unbiased sector analysis, guided site visits, and clear registry advice.",
+    title: "Property Buying Assistance in Noida (Wave Amore & Godrej Woods) | Dhami Real Estate",
+    description: "Personalized assistance for buying your flat in Wave Amore (Sector 32), Godrej Woods (Sector 43), or across Noida. Unbiased sector analysis, guided visits, and clear registry advice.",
     canonical: `${BUSINESS_CONFIG.domain}/services/buy-property`,
-    keywords: "Buy Flat in Noida, Buy Property in Noida, Buy Apartment Sector 150 Noida, Noida Expressway Apartments, Home Buying Assistance Noida",
+    keywords: "Buy Flat in Wave Amore Noida, Buy Apartment in Godrej Woods Sector 43, Buy Property in Sector 32 Noida, Home Buying Assistance Noida",
   },
   "/services/sell-property": {
     title: "Sell Your Property in Noida & NCR | Dhami Real Estate & Construction",
-    description: "Sell your residential flat, builder floor, or commercial unit with confidence. Realistic market valuations, screened genuine buyers, and hassle-free closing assistance.",
+    description: "Sell your residential flat in Wave Amore, Godrej Woods, builder floor, or commercial unit with confidence. Realistic valuations, screened genuine buyers, and closing assistance.",
     canonical: `${BUSINESS_CONFIG.domain}/services/sell-property`,
-    keywords: "Sell Property in Noida, Sell Flat in Noida, List Property Noida, Property Valuation Noida, Sell Commercial Space Noida",
+    keywords: "Sell Property in Noida, Sell Flat in Wave Amore, Sell Apartment Godrej Woods, Property Valuation Sector 32 Noida",
   },
   "/services/rental-properties": {
     title: "Rental & Tenancy Services in Noida | Dhami Real Estate & Construction",
     description: "Find verified rental apartments or reliable tenants in Noida and Greater Noida. Complete assistance with tenant verification, rent agreements, and society handovers.",
     canonical: `${BUSINESS_CONFIG.domain}/services/rental-properties`,
-    keywords: "Property for Rent in Noida, Flat for Rent in Noida Sector 78, Rent Apartment Noida Expressway, Tenant Verification Noida",
+    keywords: "Property for Rent in Noida, Flat for Rent Sector 32 Noida, Flat for Rent Wave Amore, Rent Apartment Noida, Tenant Verification Noida",
   },
   "/properties": {
     title: "Property Listings in Noida & Greater Noida | Dhami Real Estate",
-    description: "Browse curated apartments, builder floors, plots, and commercial properties available for sale and rent in Noida, Greater Noida, and Expressway sectors.",
+    description: "Browse curated apartments in Wave Amore (Sector 32), Godrej Woods (Sector 43), builder floors, plots, and commercial properties in Noida and Greater Noida.",
     canonical: `${BUSINESS_CONFIG.domain}/properties`,
-    keywords: "Properties in Noida, Flats for Sale in Noida, Noida Expressway Properties, Commercial Office Noida Sector 62, Greater Noida Plots",
+    keywords: "Wave Amore Listings, Godrej Woods Sector 43 Flats, Properties in Sector 32 Noida, Flats for Sale in Noida, Commercial Office Noida",
   },
   "/areas": {
-    title: "Areas We Serve | Noida, Greater Noida & Delhi NCR Real Estate",
-    description: "Explore the micro-markets we serve across Noida, Greater Noida West (Noida Extension), Expressway sectors, Pari Chowk, and East Delhi links.",
+    title: "Areas We Serve | Sector 32, Sector 43, Noida & Greater Noida Real Estate",
+    description: "Explore the micro-markets we serve including Sector 32 (Wave City Center / Wave Amore), Sector 43 (Godrej Woods), Expressway sectors, Greater Noida West, and East Delhi links.",
     canonical: `${BUSINESS_CONFIG.domain}/areas`,
-    keywords: "Areas We Serve, Property Dealer in Greater Noida, Noida Extension Property, Sector 150 Noida, Sector 62 Noida Real Estate",
+    keywords: "Sector 32 Noida Real Estate, Wave Amore Sector 32, Godrej Woods Sector 43, Noida Extension Property, Sector 150 Noida",
   },
   "/contact": {
-    title: "Contact Office & Verified Details | Dhami Real Estate & Construction",
-    description: "Get in touch with Dhami Real Estate & Construction. Call us, WhatsApp directly, or visit our Noida office for personalized real estate guidance.",
+    title: "Contact Sector 32 Noida Office & Verified Details | Dhami Real Estate",
+    description: "Get in touch with Birender Singh Dhami and Dhami Real Estate & Construction in Sector 32, Noida. Call +91 99904 24286 or +91 97168 07042, WhatsApp directly, or visit our office.",
     canonical: `${BUSINESS_CONFIG.domain}/contact`,
-    keywords: "Contact Dhami Real Estate, Dhami Real Estate Phone Number, Dhami Real Estate Noida Address, Property Dealer Office Noida",
+    keywords: "Contact Dhami Real Estate, Birender Singh Dhami Phone Number, Dhami Real Estate Sector 32 Noida Address, Property Dealer Office Sector 32 Noida",
   },
   "/privacy-policy": {
     title: "Privacy Policy | Dhami Real Estate & Construction",
@@ -92,7 +92,13 @@ export function getLocalBusinessSchema() {
     "alternateName": BUSINESS_CONFIG.shortName,
     "url": BUSINESS_CONFIG.domain,
     "description": BUSINESS_CONFIG.description,
-    "telephone": c.primaryPhone,
+    "founder": {
+      "@type": "Person",
+      "name": BUSINESS_CONFIG.leadership.name,
+      "jobTitle": BUSINESS_CONFIG.leadership.role
+    },
+    "taxID": BUSINESS_CONFIG.compliance.gstin,
+    "telephone": [c.primaryPhone, c.secondaryPhone],
     "email": c.email,
     "image": DEFAULT_SEO.ogImage,
     "address": {
@@ -105,8 +111,8 @@ export function getLocalBusinessSchema() {
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": "28.6280", // Sector 62 Noida coordinates
-      "longitude": "77.3649"
+      "latitude": "28.5779",
+      "longitude": "77.3483"
     },
     "openingHoursSpecification": [
       {
@@ -123,9 +129,10 @@ export function getLocalBusinessSchema() {
       }
     ],
     "areaServed": [
+      { "@type": "AdministrativeArea", "name": "Sector 32, Noida, Uttar Pradesh" },
+      { "@type": "AdministrativeArea", "name": "Sector 43, Noida, Uttar Pradesh" },
       { "@type": "AdministrativeArea", "name": "Noida, Uttar Pradesh" },
       { "@type": "AdministrativeArea", "name": "Greater Noida, Uttar Pradesh" },
-      { "@type": "AdministrativeArea", "name": "Greater Noida West (Noida Extension)" },
       { "@type": "AdministrativeArea", "name": "Delhi NCR" }
     ],
     "priceRange": "₹₹ - ₹₹₹₹",

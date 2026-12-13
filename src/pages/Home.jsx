@@ -2,6 +2,7 @@ import React from 'react';
 import SeoHead from '../components/common/SeoHead';
 import Hero from '../components/home/Hero';
 import AboutIntro from '../components/home/AboutIntro';
+import FeaturedProjects from '../components/home/FeaturedProjects';
 import ServicesGrid from '../components/home/ServicesGrid';
 import PropertyCategories from '../components/home/PropertyCategories';
 import FeaturedProperties from '../components/home/FeaturedProperties';
@@ -25,6 +26,9 @@ export default function Home() {
 
       {/* Introduction to Advisory Ethos */}
       <AboutIntro />
+
+      {/* Flagship Projects Specialisation: Wave Amore & Godrej Woods */}
+      <FeaturedProjects />
 
       {/* Property Categories (Visual Grid) */}
       <PropertyCategories />

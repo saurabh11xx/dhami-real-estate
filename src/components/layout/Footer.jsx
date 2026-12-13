@@ -65,11 +65,14 @@ export default function Footer() {
             </div>
 
             <p className="text-sm text-sandstone-300 leading-relaxed pr-4">
-              A boutique property consultancy and advisory firm established in Noida. We assist families, professionals, and businesses in buying, selling, and renting properties with transparent local guidance.
+              Led by <strong className="text-ivory-100">{BUSINESS_CONFIG.leadership.name}</strong> ({BUSINESS_CONFIG.leadership.role}) in Sector 32, Noida. We specialise in Wave Amore (Sector 32), Godrej Woods (Sector 43), and transparent residential &amp; commercial guidance across Noida and Delhi NCR.
             </p>
 
-            <div className="pt-2 text-xs text-sandstone-400">
-              <p className="font-medium text-sandstone-300 mb-1">Authenticity & Disclosure:</p>
+            <div className="pt-2 text-xs text-sandstone-400 space-y-1.5">
+              <p className="font-medium text-sandstone-200">
+                GSTIN: <span className="font-mono text-brass-300">{BUSINESS_CONFIG.compliance.gstin}</span>
+              </p>
+              <p className="font-medium text-sandstone-300">Authenticity &amp; Disclosure:</p>
               <p className="leading-normal">
                 {BUSINESS_CONFIG.compliance.disclaimer}
               </p>
@@ -155,11 +158,16 @@ export default function Footer() {
                 <MapPin className="w-4 h-4 text-brass-400 shrink-0 mt-0.5" />
                 <span>{BUSINESS_CONFIG.contact.address.displayFull}</span>
               </div>
-              <div className="flex items-center gap-2">
-                <Phone className="w-4 h-4 text-brass-400 shrink-0" />
-                <a href={BUSINESS_CONFIG.contact.phoneCallable} className="hover:text-ivory-50">
-                  {BUSINESS_CONFIG.contact.displayPhone}
-                </a>
+              <div className="flex items-start gap-2">
+                <Phone className="w-4 h-4 text-brass-400 shrink-0 mt-0.5" />
+                <div className="flex flex-col gap-0.5">
+                  <a href={BUSINESS_CONFIG.contact.phoneCallable} className="hover:text-ivory-50">
+                    {BUSINESS_CONFIG.contact.displayPhone}
+                  </a>
+                  <a href={BUSINESS_CONFIG.contact.secondaryPhoneCallable} className="hover:text-ivory-50">
+                    {BUSINESS_CONFIG.contact.secondaryDisplayPhone}
+                  </a>
+                </div>
               </div>
               <div className="flex items-center gap-2">
                 <MessageSquare className="w-4 h-4 text-emerald-400 shrink-0" />
@@ -201,7 +209,7 @@ export default function Footer() {
               Office Directions
             </Link>
             <span>•</span>
-            <span className="text-sandstone-400">Noida, Uttar Pradesh</span>
+            <span className="text-sandstone-400">Sector 32, Noida • GSTIN {BUSINESS_CONFIG.compliance.gstin}</span>
           </div>
         </div>
       </div>

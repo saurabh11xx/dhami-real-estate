@@ -53,29 +53,43 @@ export default function Contact() {
                   <span className="text-[10px] font-bold text-brass-500 uppercase tracking-widest block mb-1">
                     Verified Office Location
                   </span>
-                  <h2 className="font-serif text-xl font-bold text-charcoal-900 mb-2">
+                  <h2 className="font-serif text-xl font-bold text-charcoal-900 mb-1">
                     {BUSINESS_CONFIG.name}
                   </h2>
+                  <p className="text-xs font-semibold text-forest-700 mb-2">
+                    {BUSINESS_CONFIG.leadership.name} • {BUSINESS_CONFIG.leadership.role}
+                  </p>
                   <p className="text-xs sm:text-sm text-charcoal-700 leading-relaxed font-sans">
                     {c.address.line1}, {c.address.line2}<br />
                     {c.address.locality}, {c.address.city}<br />
                     {c.address.district}, {c.address.state} – {c.address.postalCode}, India
                   </p>
+                  <p className="mt-2 text-xs text-charcoal-600">
+                    GSTIN: <strong className="font-mono text-charcoal-900">{BUSINESS_CONFIG.compliance.gstin}</strong>
+                  </p>
                 </div>
 
                 {/* Direct Calling & Messaging Links */}
                 <div className="pt-4 border-t border-sandstone-200 space-y-3.5 text-xs sm:text-sm">
-                  <div className="flex items-center justify-between">
-                    <div className="flex items-center gap-2.5 text-charcoal-700">
+                  <div className="flex items-start justify-between gap-4">
+                    <div className="flex items-center gap-2.5 text-charcoal-700 mt-0.5">
                       <Phone className="w-4 h-4 text-forest-700 shrink-0" />
                       <span>Phone:</span>
                     </div>
-                    <a
-                      href={c.phoneCallable}
-                      className="font-semibold text-charcoal-900 hover:text-forest-700"
-                    >
-                      {c.displayPhone}
-                    </a>
+                    <div className="text-right flex flex-col gap-0.5">
+                      <a
+                        href={c.phoneCallable}
+                        className="font-semibold text-charcoal-900 hover:text-forest-700"
+                      >
+                        {c.displayPhone}
+                      </a>
+                      <a
+                        href={c.secondaryPhoneCallable}
+                        className="font-semibold text-charcoal-900 hover:text-forest-700"
+                      >
+                        {c.secondaryDisplayPhone}
+                      </a>
+                    </div>
                   </div>
 
                   <div className="flex items-center justify-between">
@@ -101,7 +115,7 @@ export default function Contact() {
                       </div>
                       <a
                         href={c.emailCallable}
-                        className="font-semibold text-charcoal-900 hover:text-forest-700 truncate max-w-[200px]"
+                        className="font-semibold text-charcoal-900 hover:text-forest-700 truncate max-w-[230px]"
                       >
                         {c.email}
                       </a>
@@ -152,7 +166,7 @@ export default function Contact() {
 
             {/* Right Column: Direct Consultation Form */}
             <div className="lg:col-span-7">
-              <ContactForm defaultIntent="Buy" defaultLocation="Sector 62, Noida" />
+              <ContactForm defaultIntent="Buy" defaultLocation="Sector 32 / Wave Amore, Noida" />
 
               {/* Privacy Notice Card */}
               <div className="mt-6 p-4 bg-white border border-sandstone-200 rounded-md flex items-start gap-3 text-xs text-charcoal-600">

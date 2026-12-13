@@ -40,6 +40,7 @@ export default function Properties() {
         const q = query.toLowerCase();
         const matchesQuery =
           p.title.toLowerCase().includes(q) ||
+          (p.project && p.project.toLowerCase().includes(q)) ||
           p.locality.toLowerCase().includes(q) ||
           p.city.toLowerCase().includes(q) ||
           p.description.toLowerCase().includes(q);
@@ -58,8 +59,11 @@ export default function Properties() {
 
       // 4. Locality
       if (locality !== 'all') {
-        const matchesLoc = p.locality.toLowerCase().includes(locality.toLowerCase()) ||
-          p.city.toLowerCase().includes(locality.toLowerCase());
+        const loc = locality.toLowerCase();
+        const matchesLoc = p.locality.toLowerCase().includes(loc) ||
+          p.city.toLowerCase().includes(loc) ||
+          (p.project && p.project.toLowerCase().includes(loc)) ||
+          p.title.toLowerCase().includes(loc);
         if (!matchesLoc) return false;
       }
 
@@ -222,6 +226,8 @@ export default function Properties() {
                   className="w-full px-2.5 py-2 bg-ivory-50 border border-sandstone-300 rounded text-charcoal-800"
                 >
                   <option value="all">All Localities</option>
+                  <option value="Sector 32">Sector 32 (Wave Amore)</option>
+                  <option value="Sector 43">Sector 43 (Godrej Woods)</option>
                   <option value="Sector 150">Sector 150</option>
                   <option value="Sector 50">Sector 50</option>
                   <option value="Sector 78">Sector 78</option>

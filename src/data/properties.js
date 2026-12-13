@@ -18,6 +18,104 @@ export const PROPERTY_CATEGORIES = [
 
 export const PROPERTIES = [
   {
+    id: "DHM-107",
+    slug: "3bhk-wave-amore-wave-city-center-sector-32-noida",
+    project: "Wave Amore",
+    title: "3 BHK Ready-to-Move Residence in Wave Amore, Sector 32",
+    tagline: "3-side open air-conditioned apartment in Wave City Center steps from Noida City Centre Metro",
+    description: "Spacious luxury residence in Wave Amore inside Wave City Center, Sector 32, Noida. Designed with 3-side open layouts, expansive balconies, modular kitchen fittings, wooden master-bedroom flooring, and podium-level zero-vehicular green surroundings right next to Blue Line Metro connectivity.",
+    purpose: "sale",
+    category: "apartment",
+    categoryLabel: "Wave Amore • Apartment",
+    locality: "Sector 32",
+    city: "Noida",
+    price: 29500000, // Indicative INR 2.95 Cr (Demo representation)
+    priceDisplay: "₹2.95 Cr",
+    pricePerSqFt: "Central Noida • Ready to Move",
+    areaSqFt: 2150,
+    areaDisplay: "2,150 sq.ft (Super Built-up)",
+    carpetAreaSqFt: 1580,
+    bedrooms: 3,
+    bathrooms: 3,
+    balconies: 3,
+    furnishing: "Semi-Furnished (VRV AC & Modular Kitchen)",
+    floor: "16th of 33 Floors",
+    facing: "North-East (Podium Green Facing)",
+    parking: "2 Reserved Covered Basement Parking",
+    possessionStatus: "Ready to Move",
+    ageOfProperty: "Ready Occupied Community",
+    isFeatured: true,
+    isDemo: true,
+    images: [
+      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=1200&q=80"
+    ],
+    amenities: [
+      "Zero-Vehicular Podium Level Greens",
+      "Exclusive Residents' Clubhouse & Swimming Pool",
+      "Modern Gymnasium, Steam & Sauna",
+      "24/7 Multi-Tier Gated Security & High-Speed Lifts",
+      "EV Charging Infrastructure & Rainwater Harvesting",
+      "Dedicated Kids' Play Zones & Walking Trails"
+    ],
+    highlights: [
+      "Walking distance to Wave City Center / Noida City Centre Blue Line Metro",
+      "Located in Plot CC-01, Sector 32 next to Logix City Centre Mall",
+      "Seamless road access to DND Flyway, Sector 18 & Noida Expressway"
+    ]
+  },
+  {
+    id: "DHM-108",
+    slug: "3bhk-godrej-woods-forest-living-sector-43-noida",
+    project: "Godrej Woods",
+    title: "3 BHK Forest-View Residence in Godrej Woods, Sector 43",
+    tagline: "Urban forest living amidst 600+ trees with infinity pools and multi-level clubhouse",
+    description: "Upscale 3-bedroom residence in Godrej Woods, Sector 43, Noida—an urban forest-themed development designed by Hafeez Contractor. Surrounded by dense native greenery and elevated nature trails, offering resort-style pools, clubhouse wellness facilities, and seamless access to Golf Course Road and Sector 32.",
+    purpose: "sale",
+    category: "apartment",
+    categoryLabel: "Godrej Woods • Apartment",
+    locality: "Sector 43",
+    city: "Noida",
+    price: 34500000, // Indicative INR 3.45 Cr (Demo representation)
+    priceDisplay: "₹3.45 Cr",
+    pricePerSqFt: "UPRERA Reg. Project",
+    areaSqFt: 2088,
+    areaDisplay: "2,088 sq.ft (Super Built-up)",
+    carpetAreaSqFt: 1490,
+    bedrooms: 3,
+    bathrooms: 3,
+    balconies: 3,
+    furnishing: "Luxury Specifications",
+    floor: "12th Floor (Forest Canopy View)",
+    facing: "East Facing (Central Greens)",
+    parking: "2 Dedicated Covered Parking Slots",
+    possessionStatus: "Multi-Phase Development",
+    ageOfProperty: "Godrej Properties Development",
+    isFeatured: true,
+    isDemo: true,
+    images: [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80"
+    ],
+    amenities: [
+      "Urban Forest Theme with 600+ Mature Trees",
+      "Multi-Level Clubhouse, Spa, Sauna & Gymnasium",
+      "Infinity-Edge & Resort-Style Swimming Pools",
+      "Elevated Forest Walkways & Cycling Tracks",
+      "Tennis Courts, Kids' Play Zones & Business Centre",
+      "Multi-Tier 24/7 Controlled Access Security"
+    ],
+    highlights: [
+      "Close to Noida Golf Course Metro Station & Sector 32 City Centre",
+      "Direct connectivity to Golf Course Road, Noida Expressway & DND Flyway",
+      "Promoter RERA: Phase I (UPRERAPRJ704730) & Phase II (UPRERAPRJ145318)"
+    ]
+  },
+  {
     id: "DHM-101",
     slug: "3bhk-luxury-apartment-sector-150-noida",
     title: "3 BHK High-Rise Apartment in Green Sector 150",

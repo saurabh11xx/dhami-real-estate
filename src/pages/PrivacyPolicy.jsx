@@ -97,9 +97,10 @@ export default function PrivacyPolicy() {
               </p>
               <div className="mt-3 p-4 bg-sandstone-50 rounded border border-sandstone-200">
                 <p className="font-bold text-charcoal-900">{BUSINESS_CONFIG.name}</p>
+                <p className="text-charcoal-700 text-xs font-medium">{BUSINESS_CONFIG.leadership.name} ({BUSINESS_CONFIG.leadership.role}) • GSTIN: {BUSINESS_CONFIG.compliance.gstin}</p>
                 <p className="text-charcoal-600">{BUSINESS_CONFIG.contact.address.displayFull}</p>
                 <p className="text-charcoal-600">Email: {BUSINESS_CONFIG.contact.email}</p>
-                <p className="text-charcoal-600">Phone: {BUSINESS_CONFIG.contact.displayPhone}</p>
+                <p className="text-charcoal-600">Phone: {BUSINESS_CONFIG.contact.displayPhone} / {BUSINESS_CONFIG.contact.secondaryDisplayPhone}</p>
               </div>
             </div>
           </div>

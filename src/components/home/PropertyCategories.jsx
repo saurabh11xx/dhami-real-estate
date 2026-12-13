@@ -6,7 +6,7 @@ import SectionHeader from '../common/SectionHeader';
 const CATEGORIES = [
   {
     title: "Apartments & Flats",
-    subtitle: "High-rise towers in Sectors 150, 78, 137 & Greater Noida West",
+    subtitle: "Wave Amore (Sec 32), Godrej Woods (Sec 43), Sectors 150, 78 & 137",
     image: "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=80",
     link: "/properties?category=apartment",
     tag: "High Rises"

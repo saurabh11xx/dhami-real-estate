@@ -19,7 +19,7 @@ export default function AboutIntro() {
 
             <div className="space-y-4 text-sm sm:text-base text-charcoal-700 leading-relaxed font-sans">
               <p>
-                <strong>Dhami Real Estate & Construction</strong> operates as a focused boutique property consultancy based in Sector 62, Noida. We work with individuals, families, and businesses looking to buy, sell, or rent residential apartments, independent builder floors, commercial office spaces, and demarcated plots across Gautam Buddha Nagar and surrounding Delhi NCR.
+                <strong>Dhami Real Estate &amp; Construction</strong>, led by <strong>{BUSINESS_CONFIG.leadership.name}</strong> ({BUSINESS_CONFIG.leadership.role}), operates from Sector 32, Noida. We specialise in Central Noida flagship projects—especially <strong>Wave Amore (Sector 32)</strong> and <strong>Godrej Woods (Sector 43)</strong>—while helping families and businesses buy, sell, or rent residential apartments, builder floors, commercial offices, and plots across Noida and Delhi NCR.
               </p>
               <p>
                 The real estate market across Noida and Greater Noida is vast and diverse—ranging from expressway high-rises to established sector societies. Navigating authority regulations, verification of title documentation, and understanding actual market prices requires local familiarity. We walk you through every step personally.
@@ -74,13 +74,13 @@ export default function AboutIntro() {
                 </div>
                 <div>
                   <span className="text-[11px] font-bold text-brass-500 uppercase tracking-wider block">
-                    Leadership & Advisory
+                    {BUSINESS_CONFIG.leadership.role}
                   </span>
                   <h3 className="font-serif text-lg font-bold text-charcoal-900 leading-tight">
-                    Personalized Guidance
+                    {BUSINESS_CONFIG.leadership.name}
                   </h3>
                   <p className="text-xs text-charcoal-600 mt-0.5">
-                    Dhami Real Estate & Construction Team
+                    Dhami Real Estate &amp; Construction • Sector 32, Noida
                   </p>
                 </div>
               </div>
@@ -92,11 +92,11 @@ export default function AboutIntro() {
               <div className="space-y-2.5 text-xs text-charcoal-700 pt-2 border-t border-sandstone-200">
                 <div className="flex items-center gap-2">
                   <MapPin className="w-4 h-4 text-forest-700 shrink-0" />
-                  <span>Office: Sector 62, Noida, Uttar Pradesh</span>
+                  <span>Office: Sector 32, Noida, Uttar Pradesh – 201301</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <Building className="w-4 h-4 text-forest-700 shrink-0" />
-                  <span>Coverage: Noida, Greater Noida, Delhi NCR</span>
+                  <span>Focus: Wave Amore (Sec 32), Godrej Woods (Sec 43) &amp; Noida NCR</span>
                 </div>
               </div>
             </div>

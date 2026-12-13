@@ -314,7 +314,15 @@ export default function PropertyDetail() {
                     className="btn-secondary w-full justify-center !py-3 text-xs font-semibold"
                   >
                     <Phone className="w-4 h-4 text-forest-700" />
-                    <span>Call Consultant: {BUSINESS_CONFIG.contact.displayPhone}</span>
+                    <span>Call: {BUSINESS_CONFIG.contact.displayPhone}</span>
+                  </a>
+
+                  <a
+                    href={BUSINESS_CONFIG.contact.secondaryPhoneCallable}
+                    className="btn-secondary w-full justify-center !py-2.5 text-xs font-semibold"
+                  >
+                    <Phone className="w-4 h-4 text-forest-700" />
+                    <span>Alternate: {BUSINESS_CONFIG.contact.secondaryDisplayPhone}</span>
                   </a>
                 </div>
 
