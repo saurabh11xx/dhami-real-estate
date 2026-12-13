@@ -1,0 +1,137 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+
+  body {
+    background-color: #F8F7F4;
+    color: #1F2926;
+    overflow-x: hidden;
+  }
+
+  /* Custom subtle focus styles for accessibility */
+  :focus-visible {
+    outline: 2px solid #27483A;
+    outline-offset: 3px;
+  }
+
+  /* Clean heading typography defaults */
+  h1, h2, h3, h4, h5, h6 {
+    color: #1F2926;
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer components {
+  /* Subtle glassmorphism/elevated card with pure CSS */
+  .dhami-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E9E5DD;
+    transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .dhami-card:hover {
+    border-color: #D2AF6B;
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px -10px rgba(31, 41, 38, 0.08);
+  }
+
+  /* Editorial badge */
+  .dhami-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    padding: 0.25rem 0.75rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    border-radius: 9999px;
+  }
+
+  /* Primary action button */
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    background-color: #27483A;
+    color: #F8F7F4;
+    font-size: 0.875rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    border-radius: 0.375rem;
+    transition: all 0.2s ease;
+  }
+  .btn-primary:hover {
+    background-color: #1E3B2F;
+    box-shadow: 0 4px 14px rgba(39, 72, 58, 0.25);
+  }
+
+  /* Secondary outline button */
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    background-color: transparent;
+    color: #27483A;
+    border: 1px solid #27483A;
+    font-size: 0.875rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    border-radius: 0.375rem;
+    transition: all 0.2s ease;
+  }
+  .btn-secondary:hover {
+    background-color: #E7F0EC;
+  }
+
+  /* Brass accent button */
+  .btn-accent {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    background-color: #B8915B;
+    color: #FFFFFF;
+    font-size: 0.875rem;
+    font-weight: 600;
+    border-radius: 0.375rem;
+    transition: all 0.2s ease;
+  }
+  .btn-accent:hover {
+    background-color: #9B7443;
+    box-shadow: 0 4px 14px rgba(184, 145, 91, 0.3);
+  }
+
+  /* Architectural thin rule */
+  .arch-rule {
+    height: 1px;
+    background: linear-gradient(90deg, #E9E5DD 0%, rgba(233, 229, 221, 0.2) 100%);
+  }
+}

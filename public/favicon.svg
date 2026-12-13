@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#27483A"/>
+  <!-- Architectural Roofline & Monogram D -->
+  <path d="M16 46V22L32 14L48 22V46" stroke="#E9E5DD" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M24 46V28C24 28 29 27 34 27C39 27 42 30 42 36C42 42 39 46 34 46H24Z" fill="#B8915B" fill-opacity="0.85"/>
+  <path d="M28 32H33C35 32 37 33.5 37 36.5C37 39.5 35 41 33 41H28V32Z" fill="#1F2926"/>
+  <circle cx="32" cy="14" r="2.5" fill="#B8915B"/>
+</svg>
